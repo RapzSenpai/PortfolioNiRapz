@@ -1,7 +1,7 @@
 {
   "login": "RapzSenpai",
-  "publicRepos": 17,
-  "lastPush": "2026-11-17T07:51:24Z",
+  "publicRepos": null,
+  "lastPush": null,
   "total": 262,
   "days": [
     [
@@ -1482,6 +1482,10 @@
     ],
     [
       "2026-12-04",
+      0
+    ],
+    [
+      "2026-12-05",
       0
     ]
   ]
